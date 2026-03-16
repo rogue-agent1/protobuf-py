@@ -52,4 +52,4 @@ def demo():
     print(f"Encoded: {len(msg)} bytes: {msg.hex()}")
     decoded = ProtoBuf.decode_message(msg)
     print(f"Decoded: {decoded}")
-if __name__ == "__main__": demo()\n
+if __name__ == "__main__": demo()
