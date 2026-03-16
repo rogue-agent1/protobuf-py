@@ -1,0 +1,1 @@
+# protobuf-py\nProtobuf Lite - simplified Protocol Buffer wire format encoder\n\nZero-dependency Python CLI tool.\n\n## Usage\n```bash\npython3 protobuf.py\n```\n
